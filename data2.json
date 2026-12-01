@@ -217,5 +217,35 @@
     "type": "image", 
     "url": "https://drive.google.com/file/d/1edBgqrfI9RUcPktdE5CtIP1lZcrvKRWn/view?usp=drive_link",
     "memo1": ""
+  },
+  {
+    "id": 2486,
+    "year": "2026",
+    "region": "亞洲",
+    "country": "台灣",
+    "city": "花蓮",
+    "type": "image", 
+    "url": "https://drive.google.com/file/d/1GxfFW5_jyn53ZtaUS9mwnxJmMnLOmWT4/view?usp=drivesdk",
+    "memo1": "文化創意園區"
+  },
+  {
+    "id": 2487,
+    "year": "2026",
+    "region": "亞洲",
+    "country": "台灣",
+    "city": "花蓮",
+    "type": "image", 
+    "url": "https://drive.google.com/file/d/1qk0zXzzeWduqN8uALFdl0EQS7qDytdGp/view?usp=drivesdk",
+    "memo1": "文化創意園區"
+  },
+  {
+    "id": 2488,
+    "year": "2026",
+    "region": "亞洲",
+    "country": "台灣",
+    "city": "花蓮",
+    "type": "image", 
+    "url": "https://drive.google.com/file/d/1BkATt0Bpin4rRQpbdKsYq0R22ovB2a6p/view?usp=drivesdk",
+    "memo1": "文化創意園區"
   }
 ]
