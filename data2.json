@@ -247,5 +247,25 @@
     "type": "image", 
     "url": "https://drive.google.com/file/d/1BkATt0Bpin4rRQpbdKsYq0R22ovB2a6p/view?usp=drivesdk",
     "memo1": "文化創意園區"
+  },
+  {
+    "id": 2489,
+    "year": "2026",
+    "region": "亞洲",
+    "country": "台灣",
+    "city": "花蓮",
+    "type": "image", 
+    "url": "https://drive.google.com/file/d/1GFu2M5Sg8KaczRMYIuzFSLWneesq-uym/view?usp=drivesdk",
+    "memo1": "遠雄海洋公園"
+  },
+  {
+    "id": 2490,
+    "year": "2026",
+    "region": "亞洲",
+    "country": "台灣",
+    "city": "花蓮",
+    "type": "image", 
+    "url": "https://drive.google.com/file/d/1GCXRyPctxCUIT4zg422h6iUXS7LI0w86/view?usp=drivesdk",
+    "memo1": "遠雄海洋公園"
   }
 ]
