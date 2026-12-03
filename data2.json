@@ -267,5 +267,65 @@
     "type": "image", 
     "url": "https://drive.google.com/file/d/1GCXRyPctxCUIT4zg422h6iUXS7LI0w86/view?usp=drivesdk",
     "memo1": "遠雄海洋公園"
+  },
+  {
+    "id": 2491,
+    "year": "2026",
+    "region": "亞洲",
+    "country": "台灣",
+    "city": "花蓮",
+    "type": "image", 
+    "url": "https://drive.google.com/file/d/1IsYqzl9pKK48BPwPMiXskrOFnge__xTS/view?usp=drivesdk",
+    "memo1": "遠雄海洋公園"
+  },
+  {
+    "id": 2492,
+    "year": "2026",
+    "region": "亞洲",
+    "country": "台灣",
+    "city": "花蓮",
+    "type": "image", 
+    "url": "https://drive.google.com/file/d/17k_WPwgiiFDEGJkgzaSf0-6coxaYwNjD/view?usp=drivesdk",
+    "memo1": "遠雄海洋公園"
+  },
+  {
+    "id": 2493,
+    "year": "2026",
+    "region": "亞洲",
+    "country": "台灣",
+    "city": "花蓮",
+    "type": "video", 
+    "url": "https://drive.google.com/file/d/1-QXgw1FXthHuW0W66coDkJ0KCA59sSFx/view?usp=drivesdk",
+    "memo1": "遠雄海洋公園"
+  },
+  {
+    "id": 2494,
+    "year": "2026",
+    "region": "亞洲",
+    "country": "台灣",
+    "city": "花蓮",
+    "type": "image", 
+    "url": "https://drive.google.com/file/d/15c_cTdSaklgfaAGnuYc9g5yUITt7vYu4/view?usp=drivesdk",
+    "memo1": "遠雄海洋公園"
+  },
+  {
+    "id": 2495,
+    "year": "2026",
+    "region": "亞洲",
+    "country": "台灣",
+    "city": "花蓮",
+    "type": "image", 
+    "url": "https://drive.google.com/file/d/1PsIF408JwdQncRBt0ejw0LfNiNO4XoFl/view?usp=drivesdk",
+    "memo1": "遠雄海洋公園"
+  },
+  {
+    "id": 2490,
+    "year": "2026",
+    "region": "亞洲",
+    "country": "台灣",
+    "city": "花蓮",
+    "type": "image", 
+    "url": "http",
+    "memo1": "遠雄海洋公園"
   }
 ]
