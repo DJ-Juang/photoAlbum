@@ -957,5 +957,15 @@
     "type": "image", 
     "url": "https://drive.google.com/file/d/1BnBBPCE80z4s4dnidL04F820kkZQra0f/view?usp=drivesdk",
     "memo1": "文化創意園區"
+  },
+  {
+    "id": 2560,
+    "year": "2026",
+    "region": "亞洲",
+    "country": "台灣",
+    "city": "花蓮",
+    "type": "image", 
+    "url": "https://drive.google.com/file/d/1euNnvZKhgLHdrd5omDIe61Ff8kgzFIMF/view?usp=drivesdk",
+    "memo1": "石梯坪"
   }
 ]
