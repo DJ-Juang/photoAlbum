@@ -306,7 +306,7 @@
     "city": "花蓮",
     "type": "image", 
     "url": "https://drive.google.com/file/d/15c_cTdSaklgfaAGnuYc9g5yUITt7vYu4/view?usp=drivesdk",
-    "memo1": "遠雄海洋公園"
+    "memo1": "遠雄海洋公園-美人魚表演"
   },
   {
     "id": 2495,
@@ -316,16 +316,136 @@
     "city": "花蓮",
     "type": "image", 
     "url": "https://drive.google.com/file/d/1PsIF408JwdQncRBt0ejw0LfNiNO4XoFl/view?usp=drivesdk",
+    "memo1": "遠雄海洋公園-美人魚表演"
+  },
+  {
+    "id": 2496,
+    "year": "2026",
+    "region": "亞洲",
+    "country": "台灣",
+    "city": "花蓮",
+    "type": "video", 
+    "url": "https://drive.google.com/file/d/1O289tVSItilR3zw79q6nB-lX4PO4xlvF/view?usp=drivesdk",
     "memo1": "遠雄海洋公園"
   },
   {
-    "id": 2490,
+    "id": 2497, 
+    "year": "2026",
+    "region": "亞洲",
+    "country": "台灣",
+    "city": "花蓮",
+    "type": "image", 
+    "url": "https://drive.google.com/file/d/16S_jzg7z8Lrwbc0mo8Mc0YXcugE6Yi1K/view?usp=drivesdk",
+    "memo1": "上海時光民宿"
+  },
+  {
+    "id": 2498,
+    "year": "2026",
+    "region": "亞洲",
+    "country": "台灣",
+    "city": "花蓮",
+    "type": "image", 
+    "url": "https://drive.google.com/file/d/1fmhtRp2FlTpbXXavw_-SCshvj3ScHqdi/view?usp=drivesdk",
+    "memo1": "太平洋南濱公園"
+  },
+  {
+    "id": 2499,
+    "year": "2026",
+    "region": "亞洲",
+    "country": "台灣",
+    "city": "花蓮",
+    "type": "image", 
+    "url": "https://drive.google.com/file/d/1GjlMlRcWga9puGFpvT93XQA2Rnij3T0W/view?usp=drivesdk",
+    "memo1": "太平洋南濱公園"
+  },
+  {
+    "id": 2500,
+    "year": "2026",
+    "region": "亞洲",
+    "country": "台灣",
+    "city": "花蓮",
+    "type": "image", 
+    "url": "https://drive.google.com/file/d/1NZn-z_fv4X03eoI3u34tS2cvNQm1ySZi/view?usp=drivesdk",
+    "memo1": "太平洋南濱公園"
+  },
+  {
+    "id": 2501,
+    "year": "2026",
+    "region": "亞洲",
+    "country": "台灣",
+    "city": "花蓮",
+    "type": "image", 
+    "url": "https://drive.google.com/file/d/1oShkNZi0D1Fnf7RMLWEg2nr-ePNTzoMp/view?usp=drivesdk",
+    "memo1": "太平洋南濱公園"
+  },
+  {
+    "id": 2502,
+    "year": "2026",
+    "region": "亞洲",
+    "country": "台灣",
+    "city": "花蓮",
+    "type": "image", 
+    "url": "https://drive.google.com/file/d/1TrYXVBcbeEFQmK06znNjBJS8u7JpH2Rj/view?usp=drivesdk",
+    "memo1": "太平洋南濱公園"
+  },
+  {
+    "id": 2503,
     "year": "2026",
     "region": "亞洲",
     "country": "台灣",
     "city": "花蓮",
     "type": "image", 
     "url": "http",
-    "memo1": "遠雄海洋公園"
+    "memo1": "太平洋南濱公園"
+  },
+  {
+    "id": 2504,
+    "year": "2026",
+    "region": "亞洲",
+    "country": "台灣",
+    "city": "花蓮",
+    "type": "image", 
+    "url": "http",
+    "memo1": "太平洋南濱公園"
+  },
+  {
+    "id": 2505,
+    "year": "2026",
+    "region": "亞洲",
+    "country": "台灣",
+    "city": "花蓮",
+    "type": "image", 
+    "url": "http",
+    "memo1": "太平洋南濱公園"
+  },
+  {
+    "id": 2506,
+    "year": "2026",
+    "region": "亞洲",
+    "country": "台灣",
+    "city": "花蓮",
+    "type": "image", 
+    "url": "http",
+    "memo1": "太平洋南濱公園"
+  },
+  {
+    "id": 2507,
+    "year": "2026",
+    "region": "亞洲",
+    "country": "台灣",
+    "city": "花蓮",
+    "type": "image", 
+    "url": "http",
+    "memo1": "太平洋南濱公園"
+  },
+  {
+    "id": 2500,
+    "year": "2026",
+    "region": "亞洲",
+    "country": "台灣",
+    "city": "花蓮",
+    "type": "image", 
+    "url": "http",
+    "memo1": "太平洋南濱公園"
   }
 ]
