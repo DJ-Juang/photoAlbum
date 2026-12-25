@@ -292,7 +292,8 @@ function handleFilter() {
             String(item.country || ''),
             String(item.province || ''),
             String(item.city || ''),
-            String(item.memo1 || '')
+            String(item.memo1 || ''),
+            String(item.memo2 || '') //2026.12.25 純搜尋用不顯示出來
         ].join(' ').toLowerCase();
 
         if (keyword.includes(' and ')) {
