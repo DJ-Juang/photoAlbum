@@ -270,21 +270,128 @@ function renderPagination() {
     container.appendChild(createBtn('»', totalPages, false, currentPage === totalPages));
 }
 
+// 將布林查詢字串轉成比對函式：支援 ( )、AND、OR、NOT、not(...)
+function buildSearchMatcher(rawQuery) {
+    const query = String(rawQuery || '').trim().toLowerCase();
+    if (!query) return () => true;
+
+    // 1. 全形括弧轉半形，並用空白拆出括弧
+    const normalized = query
+        .replace(/（/g, '(')
+        .replace(/）/g, ')')
+        .replace(/\(/g, ' ( ')
+        .replace(/\)/g, ' ) ')
+        .trim();
+
+    const parts = normalized.split(/\s+/).filter(Boolean);
+    if (parts.length === 0) return () => true;
+
+    const rawTokens = parts.map(part => {
+        const upper = part.toUpperCase();
+        if (part === '(') return { type: 'LPAREN' };
+        if (part === ')') return { type: 'RPAREN' };
+        if (upper === 'AND') return { type: 'AND' };
+        if (upper === 'OR') return { type: 'OR' };
+        if (upper === 'NOT') return { type: 'NOT' };
+        return { type: 'TERM', value: part };
+    });
+
+    // 2. 隱式 AND（例如：日本 櫻花、亞洲 not(中國)）
+    const tokens = [];
+    const canEndExpr = (t) => t && (t.type === 'TERM' || t.type === 'RPAREN');
+    const canStartExpr = (t) => t && (t.type === 'TERM' || t.type === 'LPAREN' || t.type === 'NOT');
+
+    for (const curr of rawTokens) {
+        const prev = tokens[tokens.length - 1];
+        if (canEndExpr(prev) && canStartExpr(curr)) {
+            tokens.push({ type: 'AND' });
+        }
+        tokens.push(curr);
+    }
+
+    // 3. 遞迴下降解析：OR < AND < NOT < Primary
+    let pos = 0;
+    let hasError = false;
+
+    function parseOr() {
+        let left = parseAnd();
+        while (pos < tokens.length && tokens[pos].type === 'OR') {
+            pos++;
+            const right = parseAnd();
+            const prevLeft = left;
+            left = (text) => prevLeft(text) || right(text);
+        }
+        return left;
+    }
+
+    function parseAnd() {
+        let left = parseNot();
+        while (pos < tokens.length && tokens[pos].type === 'AND') {
+            pos++;
+            const right = parseNot();
+            const prevLeft = left;
+            left = (text) => prevLeft(text) && right(text);
+        }
+        return left;
+    }
+
+    function parseNot() {
+        if (pos < tokens.length && tokens[pos].type === 'NOT') {
+            pos++;
+            const operand = parseNot();
+            return (text) => !operand(text);
+        }
+        return parsePrimary();
+    }
+
+    function parsePrimary() {
+        const tok = tokens[pos];
+        if (!tok) {
+            hasError = true;
+            return () => false;
+        }
+        if (tok.type === 'LPAREN') {
+            pos++;
+            const expr = parseOr();
+            if (pos < tokens.length && tokens[pos].type === 'RPAREN') {
+                pos++;
+            } else {
+                hasError = true;
+            }
+            return expr;
+        }
+        if (tok.type === 'TERM') {
+            pos++;
+            const term = tok.value;
+            return (text) => text.includes(term);
+        }
+        hasError = true;
+        pos++;
+        return () => false;
+    }
+
+    const matcher = parseOr();
+    if (hasError || pos !== tokens.length) {
+        return (text) => text.includes(query);
+    }
+    return matcher;
+}
+
 function handleFilter() {
     const c = document.getElementById('countryFilter').value;
     const p = document.getElementById('provinceFilter').value;
     const city = document.getElementById('cityFilter').value;
-    const keyword = document.getElementById('searchInput').value.toLowerCase().trim();
+    const keyword = document.getElementById('searchInput').value.trim();
+    const matchesKeyword = buildSearchMatcher(keyword);
 
     filteredData = rawData.filter(item => {
         const matchCountry = (c === 'all' || item.country === c);
         const matchProvince = (p === 'all' || item.province === p);
         const matchCity = (city === 'all' || item.city === city);
-        
+
         if (!matchCountry || !matchProvince || !matchCity) return false;
         if (!keyword) return true;
 
-        // 將年份轉為字串並與其他欄位結合成完整的檢索字串
         const text = [
             String(item.year || ''),
             String(item.region || ''),
@@ -293,25 +400,16 @@ function handleFilter() {
             String(item.province || ''),
             String(item.city || ''),
             String(item.memo1 || ''),
-            String(item.memo2 || '') //2026.12.25 純搜尋用不顯示出來
+            String(item.memo2 || '')
         ].join(' ').toLowerCase();
 
-        if (keyword.includes(' and ')) {
-            const keywords = keyword.split(/\s+and\s+/i);
-            return keywords.every(k => text.includes(k.trim()));
-        }
-
-        if (keyword.includes(' or ')) {
-            const keywords = keyword.split(/\s+or\s+/i);
-            return keywords.some(k => text.includes(k.trim()));
-        }
-
-        return text.includes(keyword);
+        return matchesKeyword(text);
     });
 
     currentPage = 1;
     renderGallery();
 }
+
 // 燈箱互動邏輯
 function setupLightbox() {
     const lightbox = document.getElementById('lightbox');
