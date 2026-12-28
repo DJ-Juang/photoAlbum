@@ -15829,7 +15829,8 @@
     "country": "台灣",
     "type": "image", 
     "url": "https://drive.google.com/file/d/1SqhdeyrScAyap_1Ygn0gBLq1xh3uIPgv/view?usp=drive_link",
-    "memo1": "家庭照 2024"
+    "memo1": "家庭照 2024",
+    "memo2": "子賢"
   },
   {
     "id": 1613,
@@ -15847,7 +15848,8 @@
     "country": "台灣",
     "type": "image", 
     "url": "https://drive.google.com/file/d/1sPLI6z3Ka0dqHimtd3mPEqenzKMtwys4/view?usp=drive_link",
-    "memo1": "家庭照 2025"
+    "memo1": "家庭照 2025",
+    "memo2": "子賢子毅子寬"
   },
   {
     "id": 1615,
@@ -15883,7 +15885,8 @@
     "country": "台灣",
     "type": "image", 
     "url": "https://drive.google.com/file/d/1LCSI8CT968ZnKRwf4ncn3JAFgnz7HZbQ/view?usp=drive_link",
-    "memo1": "家庭照 2026"
+    "memo1": "家庭照 2026",
+    "memo2": "子毅"
   },
   {
     "id": 1619,
@@ -15892,7 +15895,8 @@
     "country": "台灣",
     "type": "image", 
     "url": "https://drive.google.com/file/d/1Z1KVzJg2c_-9xpACSYEg-eGJnRvBSibH/view?usp=drive_link",
-    "memo1": "家庭照 2026"
+    "memo1": "家庭照 2026",
+    "memo2": "子賢子毅子寬"
   },
   {
     "id": 1620,
@@ -15901,7 +15905,8 @@
     "country": "台灣",
     "type": "image", 
     "url": "https://drive.google.com/file/d/1mgq0HGC3ZlXrRKMzNpn9FphBpe3VXnTT/view?usp=drive_link",
-    "memo1": "家庭照 2026"
+    "memo1": "家庭照 2026",
+    "memo2": "子賢子毅子寬"
   },
   {
     "id": 1621,
@@ -15928,7 +15933,8 @@
     "country": "台灣",
     "type": "image", 
     "url": "https://drive.google.com/file/d/11_cwBxnJ5CdmGQcl7YObcbg19rESkaLD/view?usp=drive_link",
-    "memo1": "家庭照 2026"
+    "memo1": "家庭照 2026",
+    "memo2": "子賢子毅子寬"
   },
   {
     "id": 1624,
@@ -16304,7 +16310,7 @@
     "year": "1901",
     "region": "中歐",
     "country": "瑞士",
-    "type": "image", 
+    "type": "video", 
     "url": "https://www.w3schools.com/html/mov_bbb.mp4",
     "memo1": "冰河列車動態紀錄"
   },
@@ -16402,7 +16408,8 @@
     "type": "image", 
     "url": "https://drive.google.com/file/d/1TSqrOxzZbm0ZCCnDKfjedHnsRxB3qW7v/view?usp=drivesdk",
     "city": "琉森",
-    "memo1": "卡貝爾橋"
+    "memo1": "卡貝爾橋",
+    "memo2": "子毅"
   },
   {
     "id": 1672,
@@ -16411,7 +16418,8 @@
     "country": "瑞士",
     "type": "image", 
     "url": "https://drive.google.com/file/d/1MhTMuaqHH8DQVEav0CIjml--qIqgnGDJ/view?usp=drivesdk",
-    "city": "琉森"
+    "city": "琉森",
+    "memo2": "子賢子毅"
   },
   {
     "id": 1673,
@@ -16461,7 +16469,8 @@
     "type": "image", 
     "url": "https://drive.google.com/file/d/1iY-Wq1VkBrDH7Wfdedd2p6V7CUgj-KbZ/view?usp=drivesdk",
     "city": "琉森",
-    "memo1": "Rigi 前往瑞吉山"
+    "memo1": "Rigi 前往瑞吉山",
+    "memo2": "子賢子毅"
   },
   {
     "id": 1678,
@@ -16481,7 +16490,8 @@
     "type": "image", 
     "url": "https://drive.google.com/file/d/1xRLQjn1dm4ClHS-3AeoNHfODrGUrUrIB/view?usp=drivesdk",
     "city": "琉森",
-    "memo1": "Rigi"
+    "memo1": "Rigi",
+    "memo2": "子毅"
   },
   {
     "id": 1680,
@@ -16501,7 +16511,8 @@
     "type": "image", 
     "url": "https://drive.google.com/file/d/1UNk5wGj8sli0EApSzp1aizuzz2AvbdWV/view?usp=drivesdkㄨ",
     "city": "琉森",
-    "memo1": "Rigi"
+    "memo1": "Rigi",
+    "memo2": "子賢子毅"
   },
   {
     "id": 1682,
@@ -16510,7 +16521,8 @@
     "country": "義大利",
     "type": "image", 
     "url": "https://drive.google.com/file/d/1qfXGl1J1lAv_Dh72--cK-QXrSLJaePPL/view?usp=drivesdk",
-    "memo1": "米蘭大教堂"
+    "memo1": "米蘭大教堂",
+    "memo2": "子賢子毅"
   },
   {
     "id": 1683,
@@ -16519,7 +16531,8 @@
     "country": "義大利",
     "type": "image", 
     "url": "https://drive.google.com/file/d/13ZDMYj2RtCNxs1ns_CMFk7m-ZFXhWZXS/view?usp=drivesdk",
-    "memo1": "米蘭大教堂"
+    "memo1": "米蘭大教堂",
+    "memo2": "子賢子毅"
   },
   {
     "id": 1684,
@@ -16594,7 +16607,8 @@
     "type": "image", 
     "url": "https://drive.google.com/file/d/15jCeNzSRpwhRNNKuPQO1C_kzJqD_FEJ3/view?usp=drivesdk",
     "city": "佛羅倫斯",
-    "memo1": "聖母百花大教堂"
+    "memo1": "聖母百花大教堂",
+    "memo2": "子賢子毅"
   },
   {
     "id": 1692,
@@ -16683,7 +16697,8 @@
     "type": "image", 
     "url": "https://drive.google.com/file/d/1_t5eXT0cBkG3-S2_m84D24W0dKq7_4Y8/view?usp=drivesdk",
     "city": "米蘭",
-    "memo1": "斯福爾扎古堡 蛋糕噴泉"
+    "memo1": "斯福爾扎古堡 蛋糕噴泉",
+    "memo2": "子賢子毅"
   },
   {
     "id": 1701,
@@ -16773,7 +16788,8 @@
     "type": "image", 
     "url": "https://drive.google.com/file/d/1Zta9NTbPN49Wge0q3ItQUO1fQkF8LAHb/view?usp=drivesdk",
     "city": "羅馬",
-    "memo1": "羅馬競技場"
+    "memo1": "羅馬競技場",
+    "memo2": "子賢子毅"
   },
   {
     "id": 1710,
@@ -16919,7 +16935,8 @@
     "type": "image", 
     "url": "https://drive.google.com/file/d/1U5fVNAXgw6bzGDoPHAas3slglIx0Cb2a/view?usp=drivesdk",
     "city": "羅馬",
-    "memo1": "西班牙廣場-破船噴泉"
+    "memo1": "西班牙廣場-破船噴泉",
+    "memo2": "子毅"
   },
   {
     "id": 1725,
@@ -17024,7 +17041,8 @@
     "country": "義大利",
     "type": "image", 
     "url": "https://drive.google.com/file/d/1V0uCj9jsEFczws5omp9Hy-fKMjSEIeiM/view?usp=drivesdk",
-    "city": "羅馬"
+    "city": "羅馬",
+    "memo2": "子毅"
   },
   {
     "id": 1736,
@@ -17070,7 +17088,8 @@
     "country": "義大利",
     "type": "image", 
     "url": "https://drive.google.com/file/d/1R8A4e7KM5o20rCwHcG0I_oe8LH42e9yx/view?usp=drivesdk",
-    "city": "比薩"
+    "city": "比薩",
+    "memo2": "子毅"
   },
   {
     "id": 1741,
